@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "keycombat",
+  "version": "${version}",
+  "name": "KeyCombat",
+  "description": "Auto Crystal PvP + Auto Anchor PvP (giu phim de kich hoat), chuyen tu Meteor Client addon sang standalone Fabric mod.",
+  "authors": ["Viethoang"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.keycombat.KeyCombatClient"
+    ]
+  },
+  "mixins": [
+    "keycombat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
